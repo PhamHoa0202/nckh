@@ -1,0 +1,33 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# venv
+venv/
+.venv/
+
+# env
+.env
+
+# vscode
+.vscode/
+
+# streamlit
+.streamlit/
+
+# models
+*.pt
+*.bin
+*.ckpt
+models/
+
+# data
+data/*
+!data/
+!data/sms.csv
+
+# os files
+Thumbs.db
+.DS_Store

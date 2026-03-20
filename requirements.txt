@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate>=1.1.0
+datasets
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+streamlit
+matplotlib
