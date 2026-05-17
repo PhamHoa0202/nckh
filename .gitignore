@@ -18,14 +18,12 @@ venv/
 .streamlit/
 
 # models
+models/
 *.pt
 *.bin
 *.ckpt
-models/
 
-# data
 data/*
-!data/
 !data/sms.csv
 
 # os files
